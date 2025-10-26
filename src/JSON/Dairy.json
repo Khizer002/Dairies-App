@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "title": "Morning Routine Success",
+    "description": "Woke up early, exercised, and had a healthy breakfast.",
+    "date": "2025-10-18",
+    "detail": "I woke up at 6 AM today which already felt like a win. I went for a 30-minute jog and noticed I am getting faster each week. After that, I made a healthy breakfast including eggs and tea. The rest of the day felt smooth and productive. I hope I maintain this routine for the entire month!"
+  },
+  {
+    "id": 2,
+    "title": "Productive Coding Session",
+    "description": "Worked on a React project and learned Redux Toolkit.",
+    "date": "2025-10-19",
+    "detail": "Today, I spent almost 4 hours coding and fixing bugs in my project. I learned how reducers and actions work in Redux Toolkit. It felt frustrating at first but when the errors were gone, it was a great moment. I followed some documentation and tutorials which helped a lot. I feel more confident about using Redux now."
+  },
+  {
+    "id": 3,
+    "title": "Weekend Relaxation",
+    "description": "Watched my favorite show and talked with friends.",
+    "date": "2025-10-20",
+    "detail": "The entire day was chill, just what I needed! I watched a new season of a sci-fi show I love. In the evening, I called some friends and had a lot of laughs. We talked about life and shared some exciting future plans. Sometimes breaks are important to recharge. I’m glad I took this time for myself."
+  },
+  {
+    "id": 4,
+    "title": "Learning TypeScript",
+    "description": "Started using TypeScript in React.",
+    "date": "2025-10-21",
+    "detail": "TypeScript looked scary at first, but once I understood the basics, it became interesting. Today I learned how interfaces help reduce bugs. I also converted one of my existing components into TypeScript. It was challenging but rewarding. I think this will help me in bigger projects. Still a long way to go — but progress is progress!"
+  },
+  {
+    "id": 5,
+    "title": "Evening Reflection",
+    "description": "Reviewed weekly progress and set new goals.",
+    "date": "2025-10-21",
+    "detail": "Every evening should be like this! I sat down quietly and reviewed what I achieved this week. There were mistakes, but also a lot of improvements. I wrote down new goals for the coming week. I want to improve my consistency in coding and workouts. I feel grateful and hopeful for what’s ahead."
+  },
+  {
+    "id": 6,
+    "title": "New Recipe Try",
+    "description": "Cooked pasta for the first time.",
+    "date": "2025-10-22",
+    "detail": "Cooking pasta sounded easy — but I almost messed it up! I added too much salt at first so I fixed it by adding more water. The final result turned out surprisingly tasty. It made me feel proud that I prepared a proper meal by myself. Next time I might try a different sauce. Maybe cooking could become a new hobby."
+  },
+  {
+    "id": 7,
+    "title": "Gym Day",
+    "description": "Leg workout and stretching session.",
+    "date": "2025-10-23",
+    "detail": "Today was leg day and it was intense! Squats, lunges, and a lot of stretching afterward. My trainer said I improved my form, which made me feel good. The workout was tiring but satisfying. I know I will feel the soreness tomorrow but that’s the sign of progress. Keeping myself healthy feels rewarding."
+  },
+  {
+    "id": 8,
+    "title": "Great Study Session",
+    "description": "Learned FastAPI and built a small API.",
+    "date": "2025-10-24",
+    "detail": "I started learning FastAPI and honestly it is so cool! I built a small API with GET and POST endpoints. The auto-generated documentation blew my mind. I can see how this will be extremely useful for backend development. This session boosted my confidence a lot. I want to keep learning this framework deeply."
+  },
+  {
+    "id": 9,
+    "title": "Shopping Day",
+    "description": "Bought new comfortable shoes.",
+    "date": "2025-10-25",
+    "detail": "I finally bought new sneakers today! They look great and feel very comfortable. It took me a while to pick the right pair because I wanted something stylish but also durable. Walking felt so much better afterward. Sometimes good shoes make life easier. Totally worth the money!"
+  },
+  {
+    "id": 10,
+    "title": "Motivational Boost",
+    "description": "Watched a motivational video and felt inspired.",
+    "date": "2025-10-26",
+    "detail": "I watched a motivational talk about not giving up and taking small steps daily. The speaker talked about how success is all about consistency. It made me reflect on my goals and dreams. I want to stick to my habits and improve every day. Feeling refreshed and ready to push harder!"
+  }
+]
